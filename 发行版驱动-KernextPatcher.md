@@ -1,4 +1,4 @@
-[Home](./) | [Howto](./Howto) | [Releases](./Releases) | [Download](../blob/master/Releases)
+[首页](./首页) | [基层](./基层) | [发行版](./发行版) | [下载](../blob/master/Releases)
 
 ***
 
